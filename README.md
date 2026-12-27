@@ -1,13 +1,3 @@
-
-# 💫 About Me:
-
-👩🏻‍💻🎧 I'm Cyber Security Learner<br>🕵🔐I'm Junior Penetration Tester<br>⚔️ 🚩CTF Player
-
-## 🌐 Socials:
-
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/mahendraa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aryansyah mahendra)
-
-
 # Hi, I'm Aryansyah Mahendra
 
 I'm an Information Systems student at Telkom University
