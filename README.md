@@ -1,3 +1,4 @@
+
 # 💫 About Me:
 
 👩🏻‍💻🎧 I'm Cyber Security Learner<br>🕵🔐I'm Junior Penetration Tester<br>⚔️ 🚩CTF Player
@@ -5,6 +6,25 @@
 ## 🌐 Socials:
 
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/mahendraa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aryansyah mahendra)
+
+
+# Hi, I'm Aryansyah Mahendra
+
+I'm an Information Systems student at Telkom University
+Surabaya with a focus on Web Application Security.
+
+I build web applications, compete in Capture The Flag
+(CTF) competitions, and teach web security. I'm also
+exploring the security of AI-powered applications.
+
+## Portfolio & Socials
+
+- [Personal Portfolio](https://yansyamahend.github.io/aryansyahmahendra/)
+- [CTF Writeups](https://yansyamahend.github.io/aryansyahmahendra/writeups/)
+- [Achievements](https://yansyamahend.github.io/aryansyahmahendra/achievements/)
+- [Projects](https://yansyamahend.github.io/aryansyahmahendra/projects/)
+- [LinkedIn](https://www.linkedin.com/in/aryansyah-mahendra-689b1a427)
+- [Discord](https://discord.gg/mahendraa)
 
 # 💻 Tech Stack:
 
